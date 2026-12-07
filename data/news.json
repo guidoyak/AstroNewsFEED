@@ -1,8 +1,135 @@
 {
-  "last_updated": "2026-11-19T20:09:00.764875Z",
+  "last_updated": "2026-12-07T20:29:36.808642Z",
   "last_run_status": "success",
   "model": "gemini-4-hydrogen",
   "entries": [
+    {
+      "id": "astro-b51099e9db",
+      "website_source": "Astronomy.com",
+      "source_url": "https://www.astronomy.com/news/",
+      "article_url": "https://www.astronomy.com/science/fcc-approves-spacexs-million-satellite-data-center/",
+      "date": "2026-12-07",
+      "added_at": "2026-12-07T20:29:36.808642Z",
+      "title": "FCC approves SpaceX’s million-satellite data center",
+      "category": "Spaceflight",
+      "resume": "On November 25, the Federal Communications Commission approved SpaceX’s plan to deploy Starmind, an orbital artificial intelligence data center constellation of up to one million satellites by 2040. SpaceX argues that space offers near-constant sunlight for power and natural cooling to support AI computing without terrestrial electricity, water, and land demands. Although astronomers, competitors, and dark-sky advocates objected during public comments, the FCC stated most concerns fell outside its authority and called the project an important technological step. However, regulators withheld permission for orbits above 370 miles until SpaceX provides a sufficient debris plan, while the company still faces major launch, power, and chip-manufacturing hurdles.",
+      "main_facts": [
+        "The Starmind constellation could place 1 million satellites in orbit—roughly 50 times the current orbital satellite population—drawing an estimated 175 gigawatts across its computing payloads.",
+        "Each satellite is projected to draw 175 kW on average (250 kW peak) and require solar panels estimated at roughly 10,800 square feet (1,000 square meters) alongside comparably sized radiators.",
+        "Data would be routed between Starmind satellites and relayed to Earth via laser links through SpaceX's Starlink constellation.",
+        "FCC milestones require SpaceX to launch its first satellite by Nov. 25, 2033, reach 10% deployment by 2035, 50% by 2038, and 100% by 2040, or lose its license.",
+        "Satellites remain barred from orbits above 370 miles (600 kilometers)—where debris can linger for millennia—until SpaceX submits a separate end-of-life debris plan."
+      ],
+      "implications_and_development": "Moving high-power AI infrastructure into orbit could reshape both commercial spaceflight and ground-based astronomy, potentially multiplying satellite populations and orbital debris concerns. However, SpaceX acknowledges that building Starmind requires technologies that do not yet exist, including massive orbital launch capacity, in-space power generation, and AI chip production from its planned TeraFab plant. Before any satellites can deploy above 370 miles, SpaceX must submit a separate debris mitigation application while working toward strict FCC deployment deadlines beginning in 2033."
+    },
+    {
+      "id": "astro-984ac7d6cc",
+      "website_source": "Space.com",
+      "source_url": "https://www.space.com/",
+      "article_url": "https://www.space.com/space-exploration/asteroid-comet-missions/watch-chinas-tianwen-2-asteroid-probe-collect-rare-samples-from-earths-mini-moon-kamooalewa-video",
+      "date": "2026-12-07",
+      "added_at": "2026-12-07T20:29:36.808642Z",
+      "title": "Watch China's Tianwen-2 asteroid probe collect rare samples from Earth's 'mini-moon' Kamo'oalewa (video)",
+      "category": "Planetary Science",
+      "resume": "China has become the third nation to collect asteroid samples in space after its Tianwen-2 probe scooped material from the near-Earth asteroid 469219 Kamo'oalewa on December 5. Operated by China's space program, the spacecraft autonomously matched the space rock's velocity and rotation before lowering its sampling arm, using brushes and high-velocity gas nozzles to gather surface material. Launched in May 2025 on a Long March 3B rocket, Tianwen-2 marks China's first mission to an asteroid or comet. Scientists hope the samples from this Earth quasi-moon will reveal whether Kamo'oalewa is a lunar fragment ejected by an ancient impact and clarify solar system evolution.",
+      "main_facts": [
+        "Tianwen-2 collected samples from the 100-to-330-foot-wide (40-to-100-meter) near-Earth asteroid 469219 Kamo'oalewa on December 5, 2026.",
+        "The probe launched atop a Long March 3B rocket from the Xichang spaceport on May 28, 2025, for a planned 10-year mission.",
+        "Tianwen-2 used an autonomous sample acquisition arm equipped with brushes and high-velocity gas nozzles to gather surface material.",
+        "Following its lunar sample-return predecessors Chang'e 5 (2020) and Chang'e 6 (2024), Tianwen-2 is China's third overall sample-return mission."
+      ],
+      "implications_and_development": "Analyzing returned material from Kamo'oalewa could test the hypothesis that the quasi-moon is a piece of Earth's moon blasted into space by a massive impact within the last 10 million years. Tianwen-2 will remain at the asteroid until April 2027, when it will release a sample-return capsule toward Earth. Afterward, the probe will perform a gravitational slingshot around Earth to reach main-belt comet 311P/PanSTARRS around 2035 to investigate the origins of Earth's water."
+    },
+    {
+      "id": "astro-2a6eeae858",
+      "website_source": "Space.com",
+      "source_url": "https://www.space.com/",
+      "article_url": "https://www.space.com/astronomy/nasa-will-release-the-1st-images-from-the-roman-space-telescope-today-watch-it-live",
+      "date": "2026-12-07",
+      "added_at": "2026-12-07T20:29:36.808642Z",
+      "title": "NASA reveals 1st images from the Roman Space Telescope today: Watch it live",
+      "category": "Observatories",
+      "resume": "NASA is unveiling the first images from its 42-foot-long Nancy Grace Roman Space Telescope on December 7 during the American Geophysical Union annual meeting in San Francisco. Launched on August 30, 2026, atop a SpaceX Falcon Heavy rocket from Kennedy Space Center, the observatory operates at the sun-Earth Lagrange Point 2, roughly 930,000 miles from Earth. Equipped with a 300-megapixel Wide Field Instrument and a starlight-blocking Coronagraph Instrument, Roman is designed to complement the Hubble and James Webb telescopes. Its massive field of view allows astronomers to survey cosmic structures dramatically faster, searching for thousands of exoplanets while investigating dark energy and dark matter.",
+      "main_facts": [
+        "NASA scheduled the first image release for December 7, 2026, at 3:30 p.m. ET (2030 GMT) at the AGU26 meeting in San Francisco.",
+        "Roman's Wide Field Instrument (WFI) is a 300-megapixel infrared camera observing a sky area 50 times wider than the James Webb Space Telescope.",
+        "According to NASA Administrator Jared Isaacman, Roman surveys over 1,000 times faster than Hubble and captures 200 times more sky in a single image.",
+        "The Coronagraph Instrument (CGI) blocks host starlight to detect exoplanets nearly one billion times fainter than their parent stars."
+      ],
+      "implications_and_development": "By mapping vast swaths of the cosmos in infrared light, Roman is expected to study a billion galaxies over its planned five-year primary mission and shed light on dark energy and dark matter. Its high-contrast imaging technology will also advance direct exoplanet characterization beyond the capabilities of existing space observatories. Like Hubble, scientists anticipate the spacecraft could continue delivering groundbreaking science well past its baseline five-year operational lifetime."
+    },
+    {
+      "id": "astro-ccf9e9ccd4",
+      "website_source": "Space.com",
+      "source_url": "https://www.space.com/",
+      "article_url": "https://www.space.com/space-exploration/satellites/pollution-and-collision-risks-opponents-look-to-overturn-approval-of-1-million-spacex-data-center-satellites",
+      "date": "2026-12-07",
+      "added_at": "2026-12-07T20:29:36.808642Z",
+      "title": "Pollution and collision risks: Opponents look to overturn approval of 1 million SpaceX data-center satellites",
+      "category": "Spaceflight",
+      "resume": "The U.S. Federal Communications Commission Space Bureau's approval of SpaceX's Starmind constellation—a planned network of one million orbital data-center satellites—has sparked alarm among astronomers and space sustainability experts who are now exploring legal challenges. Critics warn the fleet of 246-foot-wide spacecraft would multiply Earth's orbital satellite population by a factor of 60, severely elevating collision risks, rocket emissions, and atmospheric reentry ash. The American Astronomical Society cautioned that the megaconstellation would fundamentally alter the night sky and threaten federally funded research. Legal expert Robin Frank noted that opponents could challenge the Space Bureau's ruling in Federal District Court or leverage international ground-station licensing.",
+      "main_facts": [
+        "SpaceX's approved Starmind network proposes launching one million data-center satellites, each measuring 246 feet (75 meters) wide.",
+        "Deploying the fleet would increase the number of satellites currently in Earth orbit by a factor of 60.",
+        "University of Birmingham astronautics professor Hugh Lewis calculated the constellation would statistically suffer a collision with large debris every 106 days.",
+        "Former NASA legal counsel Robin Frank highlighted that the decision came solely from the FCC Space Bureau, making it challengeable in U.S. Federal District Court."
+      ],
+      "implications_and_development": "If constructed as envisioned, Starmind could create bright artificial rings around Earth that outshine visible stars, hinder ground-based astronomy, and generate hazardous cascades of space debris alongside upper-atmosphere pollution. Opponents are examining urgent U.S. court injunctions citing irreversible harm, while international regulators could impose strict ground-station licensing requirements on SpaceX outside American jurisdiction. How courts and international bodies respond will set a critical precedent for governing massive commercial megaconstellations."
+    },
+    {
+      "id": "astro-5af5bda657",
+      "website_source": "Space.com",
+      "source_url": "https://www.space.com/",
+      "article_url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-eutelsat-oneweb-internet-satellites-vandenberg",
+      "date": "2026-12-07",
+      "added_at": "2026-12-07T20:29:36.808642Z",
+      "title": "SpaceX launches 32 internet satellites to orbit — but they aren't Starlinks (video)",
+      "category": "Spaceflight",
+      "resume": "A SpaceX Falcon 9 rocket lifted off from Vandenberg Space Force Base in California on December 7, carrying 32 broadband satellites for French operator Eutelsat rather than SpaceX's own Starlink network. The mission inaugurates Eutelsat's renewal program for its OneWeb constellation in low Earth orbit, which currently operates over 600 satellites. Following stage separation roughly two minutes into flight, the Falcon 9 first-stage booster returned to Vandenberg for its ninth landing while the upper stage proceeded to deploy the spacecraft. This flight marked the 128th Falcon 9 launch of 2026 as SpaceX begins transitioning future Starlink deployments to its larger Starship vehicle.",
+      "main_facts": [
+        "The Falcon 9 launched on December 7, 2026, at 10:50 a.m. EST (1550 GMT) from California's Vandenberg Space Force Base.",
+        "The 32 spacecraft are the first batch in Eutelsat's planned renewal program of 669 new OneWeb broadband satellites.",
+        "The mission marked the ninth flight and landing for the Falcon 9 booster and the rocket's 128th overall launch of 2026.",
+        "Deployment of the 32 OneWeb satellites was scheduled over a 34-minute window beginning about 55 minutes after liftoff."
+      ],
+      "implications_and_development": "Eutelsat's renewal campaign will progressively replace aging OneWeb spacecraft to maintain resilient global broadband connectivity for governments, institutions, and enterprise customers. Meanwhile, the launch underscores a major operational shift at SpaceX, which paused Falcon 9 Starlink launches in November for the first time since 2022 after deploying 26 Starlink satellites aboard Starship. SpaceX plans to rely entirely on the fully reusable Starship megarocket to build out its next-generation Starlink network."
+    },
+    {
+      "id": "astro-00348095ba",
+      "website_source": "Space.com",
+      "source_url": "https://www.space.com/",
+      "article_url": "https://www.space.com/astronomy/exoplanets/hazy-exoplanet-atmospheres-might-fuel-the-chemistry-of-life-scientists-say",
+      "date": "2026-12-05",
+      "added_at": "2026-12-07T20:29:36.808642Z",
+      "title": "Hazy exoplanet atmospheres might fuel the chemistry of life, scientists say",
+      "category": "Exoplanets",
+      "resume": "Photochemical haze that often obscures exoplanet surfaces from telescopes may actually foster the chemical building blocks of life, according to a study published online November 27 in The Planetary Science Journal. An international team of researchers from the United States, China, and France used the Planetary Haze Research chamber at Johns Hopkins University to synthesize exoplanet haze analogs. After exposing one analog to liquid water through hydrolysis, high-resolution mass spectrometry revealed thousands of carbon-hydrogen-nitrogen-oxygen molecules and greater chemical diversity than in the unaltered control sample. Rather than merely frustrating astronomical observations, atmospheric hazes interacting with clouds or oceans may actively generate rich prebiotic chemistry.",
+      "main_facts": [
+        "Scientists from the U.S., China, and France published the findings online on November 27, 2026, in The Planetary Science Journal.",
+        "Researchers simulated exoplanet atmospheric fog using the Planetary Haze Research chamber (PHAZER) at Johns Hopkins University.",
+        "Exposing the haze analog to water triggered hydrolysis, producing thousands of carbon-hydrogen-nitrogen-oxygen (CHNO) molecules pointing toward complex carbohydrate chemistry.",
+        "The water-exposed haze analog exhibited higher molecular diversity than the unaltered comparison analog under high-resolution mass spectrometry."
+      ],
+      "implications_and_development": "These laboratory simulations suggest that hazy exoplanets—long considered difficult targets for habitability studies—could host rich prebiotic chemical networks in their atmospheres, condensate clouds, and surface oceans. The researchers noted that future studies should deploy additional mass spectrometry techniques to definitively confirm the presence of amino acids, nucleobases, and sugars. Such findings could broaden the criteria astronomers use to identify potentially habitable worlds beyond our solar system."
+    },
+    {
+      "id": "astro-7117996f8b",
+      "website_source": "Astronomy.com",
+      "source_url": "https://www.astronomy.com/news/",
+      "article_url": "https://www.astronomy.com/science/astronomers-catch-a-comet-masquerading-as-an-asteroid/",
+      "date": "2026-12-04",
+      "added_at": "2026-12-07T20:29:36.808642Z",
+      "title": "Astronomers catch a comet masquerading as an asteroid",
+      "category": "Solar System",
+      "resume": "For nearly 30 years, astronomers classified the 1,250-foot-wide near-Earth object 1998 SH2 as an inactive rocky asteroid. However, when NASA’s Goldstone Solar System Radar failed to find it at its predicted position in August 2025, follow-up optical observations revealed it had drifted off course by 153 arcseconds. Led by NASA JPL navigation engineer Davide Farnocchia and co-author Darryl Seligman of Michigan State University, researchers determined the acceleration exceeded the Yarkovsky effect and pointed to cometary outgassing. Targeted observations with major telescopes in Hawaii and Chile subsequently revealed a faint coma and narrow tail, making 1998 SH2 the first object predicted to be a comet from its motion and confirmed by targeted observations.",
+      "main_facts": [
+        "1998 SH2 measures approximately 1,250 feet (380 meters) wide and showed no visible cometary activity from its 1998 discovery through 2016.",
+        "On Aug. 26, 2025, NASA's Goldstone Solar System Radar failed to detect the object at its expected position, before an 18-inch telescope in Brazil spotted it displaced by 153 arcseconds on Aug. 31.",
+        "Deep imaging with the 3.6-meter Canada-France-Hawaii Telescope in Hawaii, plus the 8.2-meter Very Large Telescope and Danish 1.54-meter telescope in Chile, uncovered a faint coma and narrow tail.",
+        "Published July 10 in Nature Astronomy, the study builds on a 2023 paper by co-author Darryl Seligman and Davide Farnocchia that dubbed such bodies 'dark comets.'"
+      ],
+      "implications_and_development": "Confirming 1998 SH2's cometary activity via orbital tracking demonstrates a new method for identifying faint or dark comets that appear asteroid-like in routine surveys. Accounting for hidden outgassing forces is critical because nongravitational acceleration can alter near-Earth object trajectories over multiple orbits. Updating population estimates for these concealed comets will directly improve long-term planetary defense and impact risk calculations."
+    },
     {
       "id": "astro-b97f3edbef",
       "website_source": "Astronomy.com",
